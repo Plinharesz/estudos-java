@@ -22,6 +22,6 @@ Organizo aqui os materiais produzidos em cursos, leituras e projetos pessoais. O
 
 - Java
 - IntelliJ IDEA
-- Git e GitHub
+- Git e GitHub.
 
 Este repositório está em constante evolução conforme avanço nos estudos.
